@@ -1,0 +1,7 @@
+.venv/
+.cache/
+.uv-cache/
+__pycache__/
+sync.log
+.DS_Store
+config.json
